@@ -8,7 +8,7 @@ window.SITE = {
   email: 'kirktellis@icloud.com',
   linkedin: 'https://www.linkedin.com/in/kirk-ellis',
   resumePdf: 'assets/resume.pdf',
-  photo: '',                                         // EDIT: a portrait for the About page, e.g. 'assets/me.jpg'
+  photo: 'assets/me.jpg',
   photoAlt: 'Portrait of Kirk Ellis'
 };
 
@@ -24,16 +24,19 @@ window.PROJECTS = [
   {
     title: 'Quantitative Portfolio Optimization & 130/30 Backtest',
     year: 2026,
+    team: 'Team of four',
     tags: ['Finance', 'Analytics'],
-    desc: 'Python and SQL model built on 10 years of returns for 697 S&P 500 stocks and 30 global ETFs. A 130/30 long-short strategy improved risk-adjusted returns by 25.5% at market-level risk, and beat the S&P 500 by 9.5 percentage points (30.7% vs. 21.2%) in a 16-month out-of-sample backtest.',
-    files: []
+    desc: 'Built a Python and SQL pipeline analyzing 10 years of returns across 697 S&P 500 stocks and 30 global ETFs, using volatility-matched optimization to lift risk-adjusted returns by 25.5% through a 130/30 long/short strategy. Out-of-sample backtesting (2025-2026) beat the S&P 500 by 9.5 percentage points (30.7% vs. 21.2% total return) while testing 2%-5% position caps to manage concentration risk.',
+    files: [
+      { label: 'Analysis notebook', path: 'files/quant-portfolio-optimization-notebook.html', open: true }
+    ]
   },
   {
     title: 'AB InBev Acquisition of SABMiller: M&A Analysis & Event Study',
     year: 2026,
     team: 'Team of four',
     tags: ['M&A', 'Finance'],
-    desc: 'Analysis of the 2016 deal under IFRS 3, with a Python event study of the market reaction through the Brexit vote. The $1.4B synergy target was met, but heavy debt (5.8x net debt/EBITDA at its peak) cut ROIC from 14.1% to 6.9% and halved the dividend.',
+    desc: 'Evaluated the $107B cross-border merger under IFRS 3 reverse-acquisition accounting and built a Python FX-adjusted event study tracking UK share reactions through Brexit volatility. Benchmarking 2013-2019 performance against Heineken and Carlsberg showed that despite $1.4B in early cost synergies, heavy leverage (5.8x Net Debt/EBITDA) cut ROIC in half (14.1% to 6.9%) and forced a 50% dividend cut.',
     files: [
       { label: 'Report', path: 'files/abinbev-sabmiller-ma-report.pdf' },
       { label: 'Presentation', path: 'files/abinbev-sabmiller-ma-presentation.pdf' }
@@ -44,7 +47,7 @@ window.PROJECTS = [
     year: 2025,
     team: 'Team of four',
     tags: ['Valuation', 'Finance'],
-    desc: 'A 32-tab Excel model that rebuilds six years of General Mills financials and forecasts three statements through fiscal 2030. A comparable-company EBITDA multiple values the stock at $49.59 against a $45.64 market price, supporting a Buy recommendation.',
+    desc: 'Constructed a 32-tab dynamic Excel model projecting General Mills through 2030 by blending Wall Street consensus with industry growth forecasts across 8 product segments. Diagnosed a negative-beta (-0.08) WACC distortion in the perpetuity DCF, recalibrated peer benchmarks, and issued a Buy recommendation backed by comparable EBITDA multiples ($49.59 target vs. $45.64 market price).',
     files: [
       { label: 'Report', path: 'files/general-mills-final-report.pdf' },
       { label: 'Excel model', path: 'files/general-mills-valuation-model.xlsx' }
@@ -55,7 +58,7 @@ window.PROJECTS = [
     year: 2025,
     team: 'Team of six',
     tags: ['Venture Capital', 'Valuation'],
-    desc: 'Team pitch for Verdantt Fresh, a startup pairing a produce vending machine with a food-tracking app to cut household food waste. The deck sizes the market, walks through risks and mitigations and profitability, and asks for $5 million.',
+    desc: 'Built an investor deck, 3-round VC dilution waterfall ($5M Series A to a modeled $640M Year-5 exit), unit economics, and full Series A Preferred term sheet for a food-tech produce vending startup.',
     files: [
       { label: 'Pitch deck', path: 'files/verdantt-pitch-deck.pdf' }
     ]
@@ -65,7 +68,7 @@ window.PROJECTS = [
     year: 2024,
     team: 'Team of four',
     tags: ['Analytics', 'Strategy'],
-    desc: 'Analysis of 426,880 Craigslist used car listings, cleaned to 239,026 and grouped into eight regions, with state income data added. New England is the best region to buy in (lowest average price, $19,170) and the Pacific the best to sell in (53,768 listings).',
+    desc: 'Cleaned 426,880 Craigslist vehicle listings down to 239,026 valid records in Python and merged BEA regional income data to uncover pricing arbitrage, identifying New England as the best market to buy and the Pacific region as the best to sell.',
     files: [
       { label: 'Presentation', path: 'files/used-car-pricing-presentation.pdf' },
       { label: 'Analysis notebook', path: 'files/used-car-pricing-analysis.html', open: true }
@@ -74,30 +77,42 @@ window.PROJECTS = [
   {
     title: 'EnVista Supply Chain Case Competition',
     year: 2023,
+    team: 'Team of three',
     tags: ['Competition', 'Operations'],
-    desc: 'Case competition entry on a supply chain operations challenge presented by EnVista.',
-    files: []
+    desc: 'Designed a logistics expansion plan to absorb a $500M forward buy, recommending a 787,000 sq. ft. Memphis distribution center ($39.9M) and modeling $8.05M in freight transfers alongside rail-vs.-truck savings.',
+    files: [
+      { label: 'Business plan', path: 'files/envista-supply-chain-business-plan.pdf' }
+    ]
   },
   {
     title: 'IU Real Estate Case Competition',
     year: 2023,
+    team: 'Team of four',
     tags: ['Competition', 'Valuation'],
-    desc: 'Case competition entry applying valuation to a real estate investment decision.',
-    files: []
+    desc: 'Underwrote a $1.6M value-add acquisition of an 8-unit Bloomington student housing property with a $55.8K renovation plan, building a 10-year pro forma projecting a 13.01% levered IRR (2.79x equity multiple).',
+    files: [
+      { label: 'Presentation', path: 'files/iu-real-estate-case-presentation.pdf' }
+    ]
   },
   {
     title: 'EY x SuitShop Case Competition',
     year: 2023,
+    team: 'Team of six',
     tags: ['Competition', 'Strategy'],
-    desc: 'Case competition entry with EY and SuitShop, developing strategy recommendations for SuitShop.',
-    files: []
+    desc: 'Delivered a winning consulting pitch recommending sustainable wedding-planner partnerships across California, South Carolina, and Ohio to expand SuitShop\u2019s reach beyond its physical showrooms.',
+    files: [
+      { label: 'Report', path: 'files/suitshop-sustainability-report.pdf' },
+      { label: 'Presentation', path: 'files/suitshop-case-presentation.pdf' }
+    ]
   },
   {
     title: 'IU Health Hospice Database Case Competition',
     year: 2023,
     tags: ['Competition', 'Analytics'],
-    desc: 'Case competition entry using data analysis on a hospice database for IU Health.',
-    files: []
+    desc: 'Placed 2nd out of 50 honors teams by building a relational Microsoft Access and Excel volunteer management database with automated MS Forms imports, union queries for hours tracking, and searchable reporting.',
+    files: [
+      { label: 'Screenshots', path: 'files/iu-health-hospice-database-screenshots.pdf' }
+    ]
   }
 ];
 
