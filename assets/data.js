@@ -101,21 +101,22 @@ window.PROJECTS = [
   }
 ];
 
-/* Travel photos for the About page (and a strip on the home page).
-   Put image files in assets/photos/. Until a file exists, its tile shows a
-   navy placeholder with the place name.
-   size is optional: 'wide' (two columns), 'tall' (two rows) or leave it out.
-   The eight entries below, with sizes in this order (wide, tall, plain, plain, plain, plain,
-   wide, wide), fill the grid with no gaps. If you use a different number of photos, leave
-   size out of all of them for an even grid.
-   Add country to every photo and the page shows a "places across countries" count. */
+/* Travel photos, shown in this order on the About page (the first three also appear on Home).
+   size: 'wide' (two columns), 'tall' (two rows) or leave out for a standard tile.
+   pos: which part of the photo stays visible when a tile crops it (CSS object-position).
+   The 12 sizes below (N W N T N W T W N T W T) fill the 4-column grid with no gaps.
+   If you add or remove photos, the grid may leave a gap at the end: reorder, or change a size. */
 window.PHOTOS = [
-  { src: 'assets/photos/travel-1.jpg', place: '[Place, Country]', year: 2025, caption: '[One line about this photo]', size: 'wide' },
-  { src: 'assets/photos/travel-2.jpg', place: '[Place, Country]', year: 2025, caption: '[One line about this photo]', size: 'tall' },
-  { src: 'assets/photos/travel-3.jpg', place: '[Place, Country]', year: 2024, caption: '[One line about this photo]' },
-  { src: 'assets/photos/travel-4.jpg', place: '[Place, Country]', year: 2024, caption: '[One line about this photo]' },
-  { src: 'assets/photos/travel-5.jpg', place: '[Place, Country]', year: 2023, caption: '[One line about this photo]' },
-  { src: 'assets/photos/travel-6.jpg', place: '[Place, Country]', year: 2023, caption: '[One line about this photo]' },
-  { src: 'assets/photos/travel-7.jpg', place: '[Place, Country]', year: 2022, caption: '[One line about this photo]', size: 'wide' },
-  { src: 'assets/photos/travel-8.jpg', place: '[Place, Country]', year: 2022, caption: '[One line about this photo]', size: 'wide' }
+  { src: 'assets/photos/singapore-2025.jpg', place: 'Chinatown, Singapore', country: 'Singapore', year: 2025, caption: 'Cross Street at dusk', alt: 'Buses and cars on a Singapore street at dusk between shophouses and apartment towers' },
+  { src: 'assets/photos/angkor-wat-2025.jpg', place: 'Angkor Wat', country: 'Cambodia', year: 2025, caption: 'Towers against the evening sky', alt: 'Silhouette of Angkor Wat at dusk with visitors walking along the path', size: 'wide', pos: '50% 35%' },
+  { src: 'assets/photos/prague-2026.jpg', place: 'Malá Strana, Prague', country: 'Czechia', year: 2026, caption: 'St. Nicholas Church', alt: 'Green copper dome and clock tower of a baroque church in Prague', pos: '50% 35%' },
+  { src: 'assets/photos/vienna-votivkirche-2026.jpg', place: 'Votivkirche, Vienna', country: 'Austria', year: 2026, caption: 'Twin spires at dusk', alt: 'Gothic church with two lit spires joined by a glowing ring against a deep blue sky', size: 'tall' },
+  { src: 'assets/photos/grand-teton-2022.jpg', place: 'Grand Teton National Park', country: 'United States', year: 2022, caption: 'The Teton Range', alt: 'Snow-dusted Teton peaks above a green valley and lake under a clear blue sky', pos: '50% 62%' },
+  { src: 'assets/photos/philippines-2025.jpg', place: 'Philippines', country: 'Philippines', year: 2025, caption: 'Boats on clear turquoise water', alt: 'Outrigger boats anchored in turquoise water beside a white sand beach and limestone cliff', size: 'wide' },
+  { src: 'assets/photos/keeneland-2025.jpg', place: 'Keeneland, Kentucky', country: 'United States', year: 2025, caption: 'The paddock before a race', alt: 'A jockey on a horse led along a brick path past a large sycamore tree at the paddock', size: 'tall', pos: '35% 50%' },
+  { src: 'assets/photos/bloomington-2025.jpg', place: 'Memorial Stadium, Bloomington', country: 'United States', year: 2025, caption: 'Game day', alt: 'A packed red football stadium seen from the upper deck with the field below', size: 'wide', pos: '50% 55%' },
+  { src: 'assets/photos/vienna-schonbrunn-2026.jpg', place: 'Schönbrunn, Vienna', country: 'Austria', year: 2026, caption: 'Rose trellis at the palace', alt: 'Red roses climbing a black trellis in front of a yellow palace with a clock', pos: '50% 60%' },
+  { src: 'assets/photos/koh-samui-2025.jpg', place: 'Koh Samui', country: 'Thailand', year: 2025, caption: 'A naga guardian with a giant Buddha behind', alt: 'Green and gold naga dragon statue in the foreground with a large white Buddha statue blurred behind', size: 'tall', pos: '70% 50%' },
+  { src: 'assets/photos/tanjung-piai-2025.jpg', place: 'Tanjung Piai', country: 'Malaysia', year: 2025, caption: 'The southernmost tip of mainland Asia', alt: 'A metal globe sculpture at the end of a pier over brown water under a cloudy sky', size: 'wide', pos: '50% 40%' },
+  { src: 'assets/photos/angkor-monkey-2025.jpg', place: 'Angkor, Cambodia', country: 'Cambodia', year: 2025, caption: 'A macaque stops for a drink', alt: 'A macaque drinking from a plastic water bottle beside stone ruins', size: 'tall', pos: '60% 50%' }
 ];

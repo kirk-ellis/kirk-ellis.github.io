@@ -162,7 +162,7 @@
     var t = asLink ? el('a', 'tile') : el('button', 'tile');
     if (asLink) { t.href = 'about.html#travel'; t.setAttribute('aria-label', 'Travel photo: ' + p.place); }
     else { t.type = 'button'; t.setAttribute('aria-label', 'Open photo: ' + p.place); if (p.size) t.classList.add(p.size); }
-    var img = el('img'); img.alt = p.alt || ''; img.loading = 'lazy'; img.src = p.src;
+    var img = el('img'); img.alt = p.alt || ''; img.loading = 'lazy'; img.src = p.src; if (p.pos) img.style.objectPosition = p.pos;
     img.addEventListener('error', function () { img.remove(); t.classList.add('ph', 'ph-' + (i % 4)); t.dataset.missing = '1'; });
     var cap = el('span', 'cap'); cap.appendChild(el('strong', null, p.place)); if (p.year) cap.appendChild(el('small', null, String(p.year)));
     t.appendChild(img); t.appendChild(cap);
