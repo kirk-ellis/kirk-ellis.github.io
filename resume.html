@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | Your Name</title>
+<meta name="description" content="Resume: education, experience and skills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="resume" data-title="Resume">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" data-fill="name">Your Name</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="resume.html" aria-current="page">Resume</a>
+      <a href="projects.html">Projects</a>
+      <button type="button" class="search" id="open-palette" aria-label="Open quick search">Search <kbd id="kbd-hint">Ctrl K</kbd></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Resume</h1>
+      <p>Last updated [Month Year]. Download the PDF or print this page.</p>
+      <div class="actions">
+        <a class="btn" href="assets/resume.pdf" data-fill="resumePdf" download>Download PDF</a>
+        <button type="button" class="btn outline" data-print>Print this page</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="sheet-wrap">
+    <div class="wrap">
+      <article class="sheet" aria-label="Resume">
+        <h2 class="r-name" data-fill="name">Your Name</h2>
+        <ul class="r-contact">
+          <li>City, State</li>
+          <li><a href="mailto:you@example.com" data-fill="email">you@example.com</a></li>
+          <li><a href="https://www.linkedin.com/in/yourname" data-fill="linkedin" target="_blank" rel="noopener">linkedin.com/in/yourname</a></li>
+        </ul>
+
+        <section class="r-sec">
+          <h2>Summary</h2>
+          <p style="margin:0">[Two sentences: who you are, what you're strongest at, and the role you want.]</p>
+        </section>
+
+        <section class="r-sec">
+          <h2>Education</h2>
+          <div class="r-item">
+            <div class="r-row"><strong>University Name</strong><span class="when">Expected May 2027</span></div>
+            <p class="r-sub">B.S. in [Major], minor in [Minor]. GPA 3.X</p>
+            <ul>
+              <li>Relevant coursework: [Course], [Course], [Course]</li>
+              <li>[Honor, scholarship or society]</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="r-sec">
+          <h2>Experience</h2>
+          <div class="r-item">
+            <div class="r-row"><strong>Role title, Company Name</strong><span class="when">Jun 2026 to Aug 2026</span></div>
+            <p class="r-sub">City, State</p>
+            <ul>
+              <li>Started with an action verb and described what you did and the result, with a number if you have one.</li>
+              <li>Built [thing] that [outcome], saving [time or money] for [team].</li>
+              <li>Presented [analysis] to [audience], leading to [decision].</li>
+            </ul>
+          </div>
+          <div class="r-item">
+            <div class="r-row"><strong>Role title, Organization Name</strong><span class="when">Sep 2024 to May 2026</span></div>
+            <p class="r-sub">City, State</p>
+            <ul>
+              <li>Led [group or project] of [N] people to [result].</li>
+              <li>Managed a [budget or process] of [size].</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="r-sec">
+          <h2>Projects</h2>
+          <div class="r-item">
+            <div class="r-row"><strong>Equity Screening Model</strong><span class="when">2026</span></div>
+            <ul><li>Ranked [N] mid-cap companies on valuation, growth and balance-sheet strength using [tools].</li></ul>
+          </div>
+        </section>
+
+        <section class="r-sec">
+          <h2>Skills</h2>
+          <dl class="r-skills">
+            <dt>Technical</dt><dd>Excel (pivot tables, financial modeling), Python, SQL</dd>
+            <dt>Software</dt><dd>PowerPoint, Bloomberg Terminal, Tableau</dd>
+            <dt>Languages</dt><dd>English (native), [Language] (conversational)</dd>
+          </dl>
+        </section>
+
+        <section class="r-sec">
+          <h2>Awards and activities</h2>
+          <div class="r-item" style="margin:0">
+            <ul style="margin:0">
+              <li>[Award or finalist placement, year]</li>
+              <li>[Club or leadership role, years]</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year"></span> <span data-fill="name">Your Name</span></span>
+    <span>
+      <a href="https://github.com/yourname" data-fill="github" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/yourname" data-fill="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+    </span>
+  </div>
+</footer>
+
+<dialog id="palette" aria-label="Quick search">
+  <input id="palette-input" type="text" placeholder="Jump to a page or project" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+  <ul id="palette-list" role="listbox" aria-label="Results"></ul>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
