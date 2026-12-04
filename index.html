@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name</title>
-<meta name="description" content="Portfolio, resume and projects.">
+<title>Kirk Ellis</title>
+<meta name="description" content="Valuation, M&A and portfolio analytics: models, case work and research.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
 
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="index.html" data-fill="name">Your Name</a>
+    <a class="brand" href="index.html" data-fill="name">Kirk Ellis</a>
     <nav class="nav" aria-label="Main">
       <a href="index.html" aria-current="page">Home</a>
       <a href="about.html">About</a>
@@ -30,15 +30,20 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <!-- EDIT the headline sentence below, or leave it as your name -->
-        <h1 data-fill="name">Your Name</h1>
-        <p class="lead">[Your degree or role] with a focus on [your area, such as finance, data or strategy]. I build clear, careful work and I'm looking for [the kind of role or internship you want].</p>
+        <h1 data-fill="name">Kirk Ellis</h1>
+        <!-- EDIT: one or two sentences in your own words -->
+        <p class="lead">I work on valuation, M&amp;A and portfolio analytics, and I like turning a messy set of numbers into a clear recommendation. This is a selection of my models, case work and research.</p>
         <div class="actions">
           <a class="btn" href="projects.html">View projects</a>
           <a class="btn outline" href="assets/resume.pdf" data-fill="resumePdf" download>Download resume</a>
         </div>
       </div>
-      <p class="monogram" aria-hidden="true" data-fill="initials">YN</p>
+
+      <figure class="frontier" id="frontier">
+        <canvas id="frontier-canvas" role="img" aria-label="Scatter plot of simulated portfolios, risk against expected return, with the efficient frontier and the maximum Sharpe ratio portfolio highlighted."></canvas>
+        <div class="ftip" id="frontier-tip" hidden></div>
+        <figcaption>Simulated portfolios of six asset classes, for illustration. Brighter points have a higher Sharpe ratio. Hover or tap a point to see its mix. <button type="button" class="textbtn" id="frontier-again">Run again</button></figcaption>
+      </figure>
       <div class="hero-rule"></div>
     </div>
   </section>
@@ -55,25 +60,30 @@
   </section>
 
   <section class="section alt">
-    <div class="wrap split">
-      <div>
-        <h2>A little about me</h2>
-        <p class="big" style="margin-top:1rem">I like turning messy information into clear decisions, and I care about getting the details right.</p>
-        <p>Currently [what you are studying or doing]. Before that, [one line of background]. I'm happiest working on [type of problem or team].</p>
-        <a class="link" href="about.html">More about me</a>
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2>A little about me</h2>
+          <!-- EDIT: a short intro -->
+          <p class="big" style="margin-top:1rem">I like getting the details right, and explaining what the numbers mean in plain language.</p>
+          <p>I study [your program] at [your school], and I've competed in several case competitions across finance, operations and strategy. Outside of class I love to travel, and some of my favorite photos are below.</p>
+          <a class="link" href="about.html">More about me</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Based in</dt><dd>City, State</dd></div>
+          <div><dt>Focus</dt><dd>Valuation, M&amp;A, quantitative analysis</dd></div>
+          <div><dt>Case competitions</dt><dd>Four and counting</dd></div>
+        </dl>
       </div>
-      <dl class="facts">
-        <div><dt>Based in</dt><dd>City, State</dd></div>
-        <div><dt>Focus</dt><dd>Finance, data, strategy</dd></div>
-        <div><dt>Looking for</dt><dd>Internships and entry-level roles</dd></div>
-      </dl>
+      <div class="strip" data-photo-strip data-limit="3"></div>
+      <p class="hint"><a class="link" href="about.html#travel">See more travel photos</a></p>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap">
-      <h2>Let's talk</h2>
-      <p>If you're hiring or want to compare notes, email is the fastest way to reach me.</p>
+      <h2>Get in touch</h2>
+      <p>Questions about a project, or want to talk through a model? Email works best.</p>
       <div class="actions">
         <a class="btn" href="mailto:you@example.com" data-fill="email">you@example.com</a>
         <button type="button" class="btn outline" data-copy-email>Copy address</button>
@@ -85,16 +95,16 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>&copy; <span id="year"></span> <span data-fill="name">Your Name</span></span>
+    <span>&copy; <span id="year"></span> <span data-fill="name">Kirk Ellis</span></span>
     <span>
-      <a href="https://github.com/yourname" data-fill="github" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:you@example.com" data-fill="mailto">Email</a>
       <a href="https://www.linkedin.com/in/yourname" data-fill="linkedin" target="_blank" rel="noopener">LinkedIn</a>
     </span>
   </div>
 </footer>
 
 <dialog id="palette" aria-label="Quick search">
-  <input id="palette-input" type="text" placeholder="Jump to a page or project" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+  <input id="palette-input" type="text" placeholder="Jump to a page, tag or project" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
   <ul id="palette-list" role="listbox" aria-label="Results"></ul>
 </dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>

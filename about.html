@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About | Your Name</title>
-<meta name="description" content="Interests, places I've been and what I've done.">
+<title>About | Kirk Ellis</title>
+<meta name="description" content="Background, interests and photos from my travels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
 
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="index.html" data-fill="name">Your Name</a>
+    <a class="brand" href="index.html" data-fill="name">Kirk Ellis</a>
     <nav class="nav" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="about.html" aria-current="page">About</a>
@@ -30,59 +30,62 @@
   <section class="page-head">
     <div class="wrap">
       <h1>About me</h1>
-      <p>The short version: what I'm interested in, where I've been, and what I've worked on.</p>
+      <p>A short introduction, a few interests, and photos from places I've been.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap split">
       <div>
-        <p class="big">I'm a [your role or student status] who enjoys [a type of problem], and I'm drawn to work where careful analysis leads to a real decision.</p>
-        <!-- EDIT: two or three sentences in your own voice -->
-        <p>I grew up in [place] and studied [subject] at [school]. Along the way I've [a highlight, such as a leadership role, a competition, or a job] and learned how much good work depends on clear communication.</p>
-        <p>Away from the desk, you'll find me [a hobby]. I'm always glad to talk about [a topic you enjoy].</p>
+        <!-- EDIT: the next three paragraphs, in your own words -->
+        <p class="big">I work on valuation, M&amp;A and portfolio analytics, and I'm at my best when a pile of numbers has to become a clear recommendation.</p>
+        <p>I grew up in [place] and study [your program] at [your school]. Along the way I've competed in several case competitions, which taught me how much good analysis depends on clear communication.</p>
+        <p>Away from the desk, I [a hobby]. I also love to travel, and the photos below are from some of my favorite trips.</p>
+        <dl class="facts" style="margin-top:2rem;max-width:36rem">
+          <div><dt>Based in</dt><dd>City, State</dd></div>
+          <div><dt>Currently</dt><dd>[School and program]</dd></div>
+          <div><dt>Focus</dt><dd>Valuation, M&amp;A, quantitative analysis</dd></div>
+          <div><dt>Languages</dt><dd>English, [another]</dd></div>
+        </dl>
       </div>
-      <dl class="facts">
-        <div><dt>Based in</dt><dd>City, State</dd></div>
-        <div><dt>Currently</dt><dd>[School or role]</dd></div>
-        <div><dt>Languages</dt><dd>English, [another]</dd></div>
-        <div><dt>Open to</dt><dd>Internships and entry-level roles</dd></div>
-      </dl>
+      <div class="portrait-col">
+        <figure class="portrait" id="portrait"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="travel">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Where I've been</h2>
+        <p class="stat" id="gallery-stat"></p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+      <p class="hint">Select a photo to view it larger. Arrow keys move between photos.</p>
     </div>
   </section>
 
   <section class="section alt">
-    <div class="wrap trio">
+    <div class="wrap duo">
       <div>
         <h2>Interests</h2>
-        <!-- EDIT: a few interests, each with one line -->
+        <!-- EDIT: change or add interests -->
         <ul class="plain">
-          <li><strong>Markets and economics</strong><span>Reading earnings reports and policy news</span></li>
-          <li><strong>Data storytelling</strong><span>Making numbers easy to act on</span></li>
-          <li><strong>Distance running</strong><span>Two half marathons and counting</span></li>
-          <li><strong>Travel and languages</strong><span>Learning [language] on the side</span></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Where I've been</h2>
-        <!-- EDIT: places you've lived, studied, worked or traveled -->
-        <ul class="plain">
-          <li><strong>City, State</strong><span>Home base, [years]</span></li>
-          <li><strong>London, United Kingdom</strong><span>Study abroad semester</span></li>
-          <li><strong>New York, New York</strong><span>Summer internship</span></li>
-          <li><strong>Tokyo, Japan</strong><span>Two weeks of travel</span></li>
+          <li><strong>Case competitions</strong><span>Four so far, across finance, operations and strategy</span></li>
+          <li><strong>Markets and deal-making</strong><span>How deals get valued, and how the market reacts</span></li>
+          <li><strong>Quantitative methods</strong><span>Portfolio construction and backtesting</span></li>
+          <li><strong>Travel and photography</strong><span>Photos from my trips are above</span></li>
         </ul>
       </div>
       <div>
         <h2>What I've done</h2>
-        <!-- EDIT: milestones, newest first -->
         <ul class="plain">
-          <li><strong>2026</strong><span>[Role or award, organization]</span></li>
-          <li><strong>2025</strong><span>[Internship, firm or company]</span></li>
-          <li><strong>2024</strong><span>[Leadership role or competition]</span></li>
-          <li><strong>2023</strong><span>Started [degree] at [school]</span></li>
+          <li><strong>2026</strong><span>Portfolio optimization and 130/30 backtest; AB InBev and SABMiller event study</span></li>
+          <li><strong>2025</strong><span>General Mills valuation model; Verdantt Fresh venture capital pitch</span></li>
+          <li><strong>2024</strong><span>Regional used car market pricing analysis</span></li>
+          <li><strong>2023</strong><span>Four case competitions: EnVista, IU Real Estate, EY x SuitShop, IU Health Hospice</span></li>
         </ul>
-        <p style="margin-top:1.25rem"><a class="link" href="resume.html">See my full resume</a></p>
+        <p style="margin-top:1.25rem"><a class="link" href="projects.html">See the projects</a>&nbsp;&nbsp;<a class="link" href="resume.html">See my resume</a></p>
       </div>
     </div>
   </section>
@@ -90,10 +93,10 @@
   <section class="band">
     <div class="wrap">
       <h2>Get in touch</h2>
-      <p>I'm happy to share more about any project or experience.</p>
+      <p>I'm happy to share more about any project.</p>
       <div class="actions">
         <a class="btn" href="mailto:you@example.com" data-fill="email">you@example.com</a>
-        <a class="btn outline" href="projects.html">View projects</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/yourname" data-fill="linkedin" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
   </section>
@@ -101,16 +104,27 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>&copy; <span id="year"></span> <span data-fill="name">Your Name</span></span>
+    <span>&copy; <span id="year"></span> <span data-fill="name">Kirk Ellis</span></span>
     <span>
-      <a href="https://github.com/yourname" data-fill="github" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:you@example.com" data-fill="mailto">Email</a>
       <a href="https://www.linkedin.com/in/yourname" data-fill="linkedin" target="_blank" rel="noopener">LinkedIn</a>
     </span>
   </div>
 </footer>
 
+<dialog id="lightbox" aria-label="Photo viewer">
+  <div class="lb-stage">
+    <img id="lb-img" alt="" hidden>
+    <div class="lb-ph" id="lb-ph" hidden></div>
+  </div>
+  <p class="lb-cap" id="lb-cap"></p>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous photo">&#8249;</button>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next photo">&#8250;</button>
+  <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close viewer">&times;</button>
+</dialog>
+
 <dialog id="palette" aria-label="Quick search">
-  <input id="palette-input" type="text" placeholder="Jump to a page or project" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+  <input id="palette-input" type="text" placeholder="Jump to a page, tag or project" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
   <ul id="palette-list" role="listbox" aria-label="Results"></ul>
 </dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
