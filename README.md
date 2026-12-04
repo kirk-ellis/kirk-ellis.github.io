@@ -3,11 +3,11 @@
 Four pages: Home, About, Resume, Projects. No build step, just open `index.html`.
 
 ## Make it yours
-1. **assets/data.js**: your email, LinkedIn address, portrait, project list and travel photo list. Edit this one file and most of the site updates.
-2. **about.html**, **index.html**, **resume.html**: replace the text in [square brackets]. Comments marked EDIT show where.
-3. **files/**: put your real project files here. Use the same file names as in `assets/data.js`, or change the paths there. The project descriptions in `data.js` are drafts, so rewrite them.
-4. **assets/resume.pdf**: replace this placeholder. Easiest way: update `resume.html`, open it in your browser, click "Print this page" and choose "Save as PDF".
-5. Search all files for `yourname`, `you@example.com` and `[` to catch leftover placeholders.
+1. **assets/data.js**: email, LinkedIn, portrait, project list and travel photo list. Most of the site updates from this one file.
+2. **Adding a project**: copy an entry in `PROJECTS`, then list its files like `files: [{ label: 'Report', path: 'files/name.pdf' }]`. Add `open: true` to a file to open it in a new tab instead of downloading. Leave `files: []` to show "Files coming soon".
+3. **files/**: put the project files here, matching the paths in `data.js`.
+4. **assets/resume.pdf**: the public version of your resume (no phone or street address). Replace it with your final PDF export when ready, and update `resume.html` to match.
+5. Case competition descriptions in `data.js` are drafts. Rewrite them in your own words.
 
 ## Add photos
 - Travel photos: put images in `assets/photos/` (JPG, about 1600 pixels wide, under 400 KB each loads fast). In `data.js`, set each entry's `src`, `place`, `year` and `caption`. Add `country` to every entry and the About page shows a "places across countries" count.

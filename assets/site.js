@@ -43,6 +43,11 @@
 
   /* ---------- Projects ---------- */
   function fileType(path) { var m = /\.([a-z0-9]+)$/i.exec(path || ''); return m ? m[1].toUpperCase() : 'File'; }
+  /* A project's files as a list (also accepts a single file: 'path' for older entries). */
+  function projectFiles(p) {
+    if (p.files && p.files.length) return p.files;
+    return p.file ? [{ label: 'Project file', path: p.file }] : [];
+  }
 
   /* opts.onTag: function(tag) makes tags filter buttons; otherwise tags link to the projects page. opts.showYear: show the year next to the title. */
   function projectItem(p, opts) {
@@ -52,6 +57,7 @@
     var left = el('div');
     var h = el('h3', null, p.title);
     if (opts.showYear !== false && p.year) h.appendChild(el('span', 'meta', String(p.year)));
+    if (p.team) h.appendChild(el('span', 'meta', p.team));
     var tg = el('div', 'tags');
     (p.tags || []).forEach(function (t) {
       var tagEl;
@@ -61,16 +67,23 @@
     });
     left.appendChild(h); left.appendChild(el('p', null, p.desc)); left.appendChild(tg);
 
-    var a = el('a', 'link get', 'Download project file (' + fileType(p.file) + ')');
-    a.href = p.file; a.setAttribute('download', '');
-    a.setAttribute('aria-label', 'Download project file for ' + p.title);
+    var fileList = el('div', 'files');
+    var pfiles = projectFiles(p);
+    if (!pfiles.length) { fileList.appendChild(el('span', 'soon', 'Files coming soon')); }
+    pfiles.forEach(function (f) {
+      var a = el('a', 'link', f.label + ' (' + fileType(f.path) + ')');
+      a.href = f.path;
+      if (f.open) { a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', 'Open ' + f.label + ' for ' + p.title + ' in a new tab'); }
+      else { a.setAttribute('download', ''); a.setAttribute('aria-label', 'Download ' + f.label + ' for ' + p.title); }
+      fileList.appendChild(a);
+    });
 
     if (p.image) {
       var im = el('img', 'thumb'); im.src = p.image; im.alt = p.imageAlt || ''; im.loading = 'lazy';
       im.addEventListener('error', function () { im.remove(); box.classList.remove('has-thumb'); });
       box.classList.add('has-thumb'); box.appendChild(im);
     }
-    box.appendChild(left); box.appendChild(a); li.appendChild(box);
+    box.appendChild(left); box.appendChild(fileList); li.appendChild(box);
     return li;
   }
 
@@ -244,9 +257,15 @@
       { label: 'Open LinkedIn', hint: 'Action', run: function () { window.open(SITE.linkedin, '_blank', 'noopener'); } }
     ].concat(tagNames.map(function (t) {
       return { label: t + ' projects', hint: 'Filter', run: go('projects.html?tag=' + encodeURIComponent(t)) };
-    })).concat(PROJECTS.map(function (p) {
-      return { label: p.title, hint: 'Download project', run: go(p.file) };
-    }));
+    })).concat(PROJECTS.reduce(function (acc, p) {
+      projectFiles(p).forEach(function (f) {
+        acc.push({
+          label: p.title + ': ' + f.label, hint: f.open ? 'Open file' : 'Download file',
+          run: f.open ? function () { window.open(f.path, '_blank', 'noopener'); } : go(f.path)
+        });
+      });
+      return acc;
+    }, []));
 
     var list = [], active = 0;
     var render = function () {
